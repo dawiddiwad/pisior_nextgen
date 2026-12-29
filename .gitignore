@@ -58,3 +58,9 @@ sysinfo.txt
 
 # Crashlytics generated file
 crashlytics-build.properties
+
+# Published WebGL export (deployed to Cloudflare)
+!/web/[Bb]uild/
+
+# Wrangler local state
+.wrangler/

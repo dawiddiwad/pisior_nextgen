@@ -1,0 +1,11 @@
+{
+  "$schema": "https://unpkg.com/wrangler@4/config-schema.json",
+  "name": "pisior",
+  "compatibility_date": "2026-12-01",
+  // Static site only: no Worker script, just the Unity WebGL export.
+  "assets": {
+    "directory": "./web"
+  },
+  // Publishes to https://pisior.<account-subdomain>.workers.dev
+  "workers_dev": true
+}
