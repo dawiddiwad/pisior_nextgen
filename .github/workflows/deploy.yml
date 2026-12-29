@@ -17,6 +17,9 @@ jobs:
     # workflow_dispatch can be started from any branch; only master goes public.
     if: github.ref == 'refs/heads/master'
     runs-on: ubuntu-latest
+    environment:
+      name: production
+      url: https://pisior.dawid89dobrowolski.workers.dev
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v7
